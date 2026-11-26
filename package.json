@@ -1,0 +1,13 @@
+{
+  "name": "shipzo-probe",
+  "version": "1.0.0",
+  "description": "Shipzo Phase 1 probe: egress geo (dual source) + TCP reachability, no secrets in repo",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}
